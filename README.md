@@ -124,4 +124,19 @@ expense-tracker-bot
 ├── src
 │   ├── main
 │   │   ├── java
-│   │   │   └── ru/sharapov/
+│   │   │   └── ru/sharapov/expensetracker
+│   │   │       ├── Expense.java
+│   │   │       ├── ExpenseRepository.java
+│   │   │       ├── TelegramBotService.java
+│   │   │       └── ExpenseTrackerBotApplication.java
+│   │   └── resources
+│   │       └── application.properties
+│   └── test
+├── docker-compose.yml
+├── pom.xml
+└── README.md
+```
+
+## Автор
+
+Проект разработан в рамках изучения Java, Spring Boot, PostgreSQL, Docker и интеграции с Telegram Bot API.
